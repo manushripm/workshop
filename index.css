@@ -1,0 +1,20 @@
+*{
+color: crimson;
+}
+h1{
+    color: blue;
+    font-size:50px;
+    font-style: italic;
+}
+#a{
+    color:blueviolet;
+}
+.b{
+    font-size: 30px;
+}
+h1::after{
+    content: "hello";
+}
+h2::before{
+    content: "bye";
+}
