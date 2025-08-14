@@ -1,0 +1,53 @@
+/* Global */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa; /* default per brief */
+  margin: 0;
+  padding: 24px;
+}
+
+/* Buttons */
+.btn {
+  background-color: #4CAF50; /* green */
+  color: #fff;
+  padding: 8px 16px;
+  margin: 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.btn:active {
+  transform: translateY(1px);
+}
+
+/* Layout helpers */
+.toolbar {
+  margin-bottom: 12px;
+}
+.hidden {
+  display: none !important;
+}
+
+/* Table */
+.table {
+  width: 100%;
+  max-width: 720px;
+  border-collapse: collapse;
+  border: 1px solid #ddd; /* outer border */
+}
+
+.table th,
+.table td {
+  padding: 8px;
+  text-align: left;
+  border: 1px solid #ddd; /* cell borders */
+}
+
+.table thead th {
+  background-color: #4CAF50; /* header green */
+  color: #fff;
+}
+
+.table tbody tr:hover {
+  background-color: lightgray; /* row hover effect */
+}

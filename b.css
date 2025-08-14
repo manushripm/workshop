@@ -1,0 +1,15 @@
+.a{
+    text-align: center;
+    background-color: rgb(117, 187, 214);
+    padding:50px;
+    font-size: 20px;
+}
+
+.b{
+    background-color: cadetblue;
+    padding:20px;
+}
+h1{
+    padding: 20px;
+    background-color: blue;
+}
